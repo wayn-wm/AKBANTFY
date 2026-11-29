@@ -18,7 +18,8 @@
   "ba-698": 1795372726,
   "ba-718": 1795524969,
   "ba-717": 1795524970,
-  "ak-news-5229": 1795771207
+  "ak-news-5229": 1795771207,
+  "ak-ann-1670": 1795923798
  },
  "reminders": [
   {
@@ -37,6 +38,16 @@
    "kind": "Event",
    "title": "[ARKNIGHTS X MONSTER HUNTER] SIDESTORY: A FLURRY TO THE FLAME RERUN",
    "link": "https://arknights.global/news/5229",
+   "start": "2026-11-30T08:00:00-07:00",
+   "note": null,
+   "sent": false
+  },
+  {
+   "key": "ak-ann-1670",
+   "game": "Arknights",
+   "kind": "Maintenance",
+   "title": "Maintenance",
+   "link": "https://ark-us-static-online.yo-star.com/announce/Android/announcement/1670.html?t=1795921200",
    "start": "2026-11-30T08:00:00-07:00",
    "note": null,
    "sent": false
