@@ -23,16 +23,6 @@
  },
  "reminders": [
   {
-   "key": "ak-news-5092",
-   "game": "Arknights",
-   "kind": "Event",
-   "title": "[ARKNIGHTS X MONSTER HUNTER] SIDESTORY: THUNDER IN THE AZURE DREAM OPEN",
-   "link": "https://arknights.global/news/5092",
-   "start": "2026-11-30T03:59:00-07:00",
-   "note": null,
-   "sent": false
-  },
-  {
    "key": "ak-news-5229",
    "game": "Arknights",
    "kind": "Event",
