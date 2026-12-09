@@ -22,7 +22,8 @@
   "ak-ann-1670": 1795923798,
   "ak-news-5299": 1796733567,
   "ba-721": 1796733568,
-  "ba-720": 1796733568
+  "ba-720": 1796733568,
+  "ak-ann-1686": 1796806101
  },
  "reminders": [
   {
@@ -36,24 +37,14 @@
    "sent": false
   },
   {
-   "key": "ba-721",
-   "game": "Blue Archive JP",
-   "kind": "Event",
-   "title": "【復刻イベント】「魔法少女ヘヴィキャリバー～エラの野望と正義の資格～」紹介",
-   "link": "https://bluearchive.jp/news/newsJump/721",
-   "start": "2026-12-09T11:00:00+09:00",
-   "note": "starts after that day's maintenance",
-   "sent": true
-  },
-  {
-   "key": "ba-720",
-   "game": "Blue Archive JP",
+   "key": "ak-ann-1686",
+   "game": "Arknights",
    "kind": "Maintenance",
-   "title": "メンテナンスのお知らせ（12/9 11:00 - 17:00予定）",
-   "link": "https://bluearchive.jp/news/newsJump/720",
-   "start": "2026-12-09T11:00:00+09:00",
+   "title": "Maintenance",
+   "link": "https://ark-us-static-online.yo-star.com/announce/Android/announcement/1686.html?t=1796785200",
+   "start": "2026-12-10T08:00:00-07:00",
    "note": null,
-   "sent": true
+   "sent": false
   }
  ]
 }
