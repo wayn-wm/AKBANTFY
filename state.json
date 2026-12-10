@@ -34,7 +34,7 @@
    "link": "https://arknights.global/news/5299",
    "start": "2026-12-10T08:00:00-07:00",
    "note": null,
-   "sent": false
+   "sent": true
   },
   {
    "key": "ak-ann-1686",
@@ -44,7 +44,7 @@
    "link": "https://ark-us-static-online.yo-star.com/announce/Android/announcement/1686.html?t=1796785200",
    "start": "2026-12-10T08:00:00-07:00",
    "note": null,
-   "sent": false
+   "sent": true
   }
  ]
 }
