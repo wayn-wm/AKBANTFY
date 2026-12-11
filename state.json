@@ -23,28 +23,19 @@
   "ak-news-5299": 1796733567,
   "ba-721": 1796733568,
   "ba-720": 1796733568,
-  "ak-ann-1686": 1796806101
+  "ak-ann-1686": 1796806101,
+  "ak-news-5332": 1796968923
  },
  "reminders": [
   {
-   "key": "ak-news-5299",
+   "key": "ak-news-5332",
    "game": "Arknights",
    "kind": "Event",
-   "title": "CONTINGENCY CONTRACT: SEASON #5 BATTLEPLAN OBLITERATION OPEN",
-   "link": "https://arknights.global/news/5299",
-   "start": "2026-12-10T08:00:00-07:00",
+   "title": "[ARKNIGHTS X MY LITTLE PONY] FRIENDSHIP SIGN-IN COLLAB EVENT OPEN",
+   "link": "https://arknights.global/news/5332",
+   "start": "2026-12-17T08:00:00-07:00",
    "note": null,
-   "sent": true
-  },
-  {
-   "key": "ak-ann-1686",
-   "game": "Arknights",
-   "kind": "Maintenance",
-   "title": "Maintenance",
-   "link": "https://ark-us-static-online.yo-star.com/announce/Android/announcement/1686.html?t=1796785200",
-   "start": "2026-12-10T08:00:00-07:00",
-   "note": null,
-   "sent": true
+   "sent": false
   }
  ]
 }
