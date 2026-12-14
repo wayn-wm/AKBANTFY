@@ -24,7 +24,8 @@
   "ba-721": 1796733568,
   "ba-720": 1796733568,
   "ak-ann-1686": 1796806101,
-  "ak-news-5332": 1796968923
+  "ak-news-5332": 1796968923,
+  "ak-news-5338": 1797237946
  },
  "reminders": [
   {
@@ -33,6 +34,16 @@
    "kind": "Event",
    "title": "[ARKNIGHTS X MY LITTLE PONY] FRIENDSHIP SIGN-IN COLLAB EVENT OPEN",
    "link": "https://arknights.global/news/5332",
+   "start": "2026-12-17T08:00:00-07:00",
+   "note": null,
+   "sent": false
+  },
+  {
+   "key": "ak-news-5338",
+   "game": "Arknights",
+   "kind": "Event",
+   "title": "NEW STORY COLLECTION EVENT: BOLÍVAR DIAGNOSED",
+   "link": "https://arknights.global/news/5338",
    "start": "2026-12-17T08:00:00-07:00",
    "note": null,
    "sent": false
