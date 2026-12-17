@@ -37,7 +37,7 @@
    "link": "https://arknights.global/news/5332",
    "start": "2026-12-17T08:00:00-07:00",
    "note": null,
-   "sent": false
+   "sent": true
   },
   {
    "key": "ak-news-5338",
@@ -47,17 +47,7 @@
    "link": "https://arknights.global/news/5338",
    "start": "2026-12-17T08:00:00-07:00",
    "note": null,
-   "sent": false
-  },
-  {
-   "key": "ak-ann-1693",
-   "game": "Arknights",
-   "kind": "Maintenance",
-   "title": "Maintenance",
-   "link": "https://ark-us-static-online.yo-star.com/announce/Android/announcement/1693.html?t=1797390000",
-   "start": "2026-12-17T04:00:00-07:00",
-   "note": null,
-   "sent": false
+   "sent": true
   }
  ]
 }
