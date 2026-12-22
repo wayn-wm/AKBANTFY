@@ -39,7 +39,7 @@
    "link": "https://bluearchive.jp/news/newsJump/725",
    "start": "2026-12-23T11:00:00+09:00",
    "note": "starts after that day's maintenance",
-   "sent": false
+   "sent": true
   },
   {
    "key": "ba-724",
@@ -49,7 +49,7 @@
    "link": "https://bluearchive.jp/news/newsJump/724",
    "start": "2026-12-23T11:00:00+09:00",
    "note": null,
-   "sent": false
+   "sent": true
   }
  ]
 }
