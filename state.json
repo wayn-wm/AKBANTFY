@@ -26,7 +26,30 @@
   "ak-ann-1686": 1796806101,
   "ak-news-5332": 1796968923,
   "ak-news-5338": 1797237946,
-  "ak-ann-1693": 1797426088
+  "ak-ann-1693": 1797426088,
+  "ba-725": 1797939380,
+  "ba-724": 1797939380
  },
- "reminders": []
+ "reminders": [
+  {
+   "key": "ba-725",
+   "game": "Blue Archive JP",
+   "kind": "Event",
+   "title": "【イベント】「ENGAGE! ～トリニティフォレストに隠された秘密～」紹介",
+   "link": "https://bluearchive.jp/news/newsJump/725",
+   "start": "2026-12-23T11:00:00+09:00",
+   "note": "starts after that day's maintenance",
+   "sent": false
+  },
+  {
+   "key": "ba-724",
+   "game": "Blue Archive JP",
+   "kind": "Maintenance",
+   "title": "メンテナンスのお知らせ（12/23 11:00 - 21:00予定）",
+   "link": "https://bluearchive.jp/news/newsJump/724",
+   "start": "2026-12-23T11:00:00+09:00",
+   "note": null,
+   "sent": false
+  }
+ ]
 }
