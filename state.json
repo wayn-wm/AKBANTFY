@@ -29,18 +29,8 @@
   "ak-ann-1693": 1797426088,
   "ba-725": 1797939380,
   "ba-724": 1797939380,
-  "ak-ann-1696": 1798022412
+  "ak-ann-1696": 1798022412,
+  "ak-news-5436": 1798047258
  },
- "reminders": [
-  {
-   "key": "ak-ann-1696",
-   "game": "Arknights",
-   "kind": "Maintenance",
-   "title": "Maintenance",
-   "link": "https://ark-us-static-online.yo-star.com/announce/Android/announcement/1696.html?t=1798021800",
-   "start": "2026-12-23T05:30:00-07:00",
-   "note": null,
-   "sent": true
-  }
- ]
+ "reminders": []
 }
