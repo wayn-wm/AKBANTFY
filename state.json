@@ -30,7 +30,19 @@
   "ba-725": 1797939380,
   "ba-724": 1797939380,
   "ak-ann-1696": 1798022412,
-  "ak-news-5436": 1798047258
+  "ak-news-5436": 1798047258,
+  "ak-news-5435": 1798104088
  },
- "reminders": []
+ "reminders": [
+  {
+   "key": "ak-news-5435",
+   "game": "Arknights",
+   "kind": "Event",
+   "title": "SIDESTORY: ACT OR DIE RERUN",
+   "link": "https://arknights.global/news/5435",
+   "start": "2026-12-26T04:00:00-07:00",
+   "note": null,
+   "sent": false
+  }
+ ]
 }
